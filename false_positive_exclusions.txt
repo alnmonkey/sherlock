@@ -16,9 +16,9 @@ Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -43,4 +43,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de

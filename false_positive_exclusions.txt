@@ -4,7 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -15,10 +15,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -39,12 +39,12 @@ Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
+eintracht
 fixya
 hunting
 igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 xHamster
